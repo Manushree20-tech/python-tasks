@@ -1,4 +1,6 @@
-""" a="hello world"
+-------------some of python problems worked during my 3-week wrkshp conducted by swpnoday program ------------
+
+1.""" a="hello world"
 print(a[3:5])
 s="Exskilence"
 count=0
@@ -8,14 +10,14 @@ if count%2==0:
     print(s[count//2-1])
 else:
     print(s[count//2])
-num=[10,20,30,40,50]
+2.num=[10,20,30,40,50]
 for i in range(len(num)//2):
     print(num[i]+num[-i-1])
 s="python"
 print(s[10])
 print(s[-11])
 print(10.9//2)
-s="Exskilence"
+3.s="Exskilence"
 count=0
 for i in s:
     count+=1
@@ -23,33 +25,33 @@ if count%2==0:
     print(s[count//2-1])
 else:
     print(s[count//2])
-data=[1,'dinga',[10,20,[30,40]]]
+4.data=[1,'dinga',[10,20,[30,40]]]
 print(data[2][2][1])
-word='program'
+5.word='program'
 v=""
 print(word[-1]+word[1:-1]+word[0])
 a,b=10,5
 a,b=b,a
 print(a,b)
-a=[10,10.5,True,'hello']
+6.a=[10,10.5,True,'hello']
 for i in a:
     print(type(i))
 print("1"+"1")
 print(5//2)
-a=[1,1.2,'Training',[1,2,3]]
+7.a=[1,1.2,'Training',[1,2,3]]
 for i in a:
     if type(i) in (int,float,bool):
         print(i,':'"single value",end=" ")
     else:
         print(i,':'"multi value", end="47 ")
-a=[1,1.2,"Training",[1,2,3]]
+8.a=[1,1.2,"Training",[1,2,3]]
 print(type(a))
-marks=int(input("enter marks"))
+9.marks=int(input("enter marks"))
 if marks<=35:
     print("fail")
 else:
     print("pass")
-num=int(input("enter the number"))
+10.num=int(input("enter the number"))
 if num%2==1:
     print("weird")
     if n in range(2,5):
@@ -65,7 +67,7 @@ if num%2==1:
 else:
     print("invaild")
 
-python_marks = int(input("Enter Python marks: "))
+11.python_marks = int(input("Enter Python marks: "))
 ml_marks = int(input("Enter ML marks: "))
 ai_marks = int(input("Enter AI marks: "))
 nlp_marks = int(input("Enter NLP marks: "))
@@ -84,7 +86,7 @@ else:
         print("Total Marks:", total)
     else:
         print("Fail")
-a = [1, 1.2, True, "Training", [1, 2, 3]]
+12.a = [1, 1.2, True, "Training", [1, 2, 3]]
 x = []
 y = {}
 z = {}
@@ -113,35 +115,35 @@ print("Output-1 :", x)
 print("Output-2 :", y)
 print("Output-3 :", z)
 s=input("enter str")
-if s==s[::-1]:
+13.if s==s[::-1]:
     print("palindrome")
 else:
     print("NP")
-n=int(input("enter number:"))
+14.n=int(input("enter number:"))
 fact=1
 for i in range(1,n+1):
     fact*=i
 print("fact of num",fact)
-n=int(input("enter number:"))
+15.n=int(input("enter number:"))
 a,b=0,1
 for i in range(n):
     print(a,end=" ")
     a,b=b,a+b
-t=[9,8,7,5,4,3,7,3,6,7,1,2,4]
+16.t=[9,8,7,5,4,3,7,3,6,7,1,2,4]
 new=t.copy()
 print(t.pop())
 print(t)
 print(new)
-L=[10,20,30,40,50]
+17.L=[10,20,30,40,50]
 L.append(22)
 print(L)
-m=[10,33,57,89,34]
+18.m=[10,33,57,89,34]
 m.pop(3)
 print(m)
-k=[23,12,45,67,86]
+19.k=[23,12,45,67,86]
 k.remove(45)
 print(k)
-t=(1,2,3,4,5,6,7,3,3,3,1,1)
+20.t=(1,2,3,4,5,6,7,3,3,3,1,1)
 print(type(t))
 print(t.count(1))
 a=9
@@ -150,16 +152,16 @@ a is b
 s=9
 m=9
 s is m
-l="python programming"
+21.l="python programming"
 print("py" in l)
 "java" in l
-a=[1,2,3]
+22.a=[1,2,3]
 b=[3,2,1]
 print(a==b)
-m="manu"
+23.m="manu"
 l="manu"
 print(m==l)
-a=int(input("enter number:"))
+24.a=int(input("enter number:"))
 b=int(input("enter number:"))
 c=int(input("enter number:"))
 d=int(input("enter number:"))
@@ -174,29 +176,29 @@ else:
 num=5
 num*=3
 print(num)
-a=[10,45,23,17]
+25.a=[10,45,23,17]
 print(max(a))
-a=[1,2,3,4,5,6]
+26.a=[1,2,3,4,5,6]
 sum=0
 for i in a:
     if i%2==0:
         sum+=i
 print(sum)
-for i in range(2,11):
+27.for i in range(2,11):
     if i%2==0:
         print(i)
-m="python"
+28.m="python"
 i=0
 while i<len(m):
     if i%2==0:
         print(m[i])
     i+=1        
-m="python"
+29.m="python"
 for i in range(len(m)):
     if i%2==0:
         print(m[i])
     
-a="abc123@gmail.com"
+30.a="abc123@gmail.com"
 i=0
 b=''
 c=''
@@ -213,7 +215,7 @@ while i<len(a):
 print(b)
 print(c)
 print(d)
-a="abc123@gmail.com"
+31.a="abc123@gmail.com"
 b=''
 c=''
 d=''
@@ -608,50 +610,53 @@ while True:
         break
     else:
         print("Incorrect Password")
-for i in range(5):
+
+
+###--------------------------------some other problems--------------------------
+1.for i in range(5):
     print("*" *5)
-l=6;b=3
+2.l=6;b=3
 for i in range(3):
     print("*" *6)
-n=5
+3.n=5
 for i in range(1,n+1):
     print("*" * i)
-n=5
+4.n=5
 for i in range(5,0,-1):
     print("*" *i)
-n=5
+5.n=5
 for i in range(1,n+1):
     print('' * (n-i) + "*" *i + ''+ (n-i))
-n=5
+6.n=5
 for i in range(1,n+1):
     print(" "*(n-i)+"*"*i)
-n=5
+7.n=5
 for i in range(5,0,-1):
     print(" " *(n-i)+"*"*i)
-n=5
+8.n=5
 for i in range(1,n+1):
     print(" "*(n-i)+"*"*(2*i-1))
-n=5
+9.n=5
 for i in range(n,0,-1):
     print(" "*(n-i)+"*"*(2*i-1))
-n=5
+10.n=5
 for i in range(1,n+1):
     print(" "*(n-i)+"*"*(2*i-1))
 for i in range(n-1,0,-1):
     print(" "*(n-i)+"*"*(2*i-1))
     
-n=5
+11.n=5
 for i in range(1,n+1):
     print(" "*(n-i)+"*"*(2*i-1))
 for i in range(n-1,0,-1):
     print(" "*(n-i)+"*"*(2*i-1))
-n=5
+12.n=5
 for i in range(1,n+1):
     print("*" * i)
 for i in range(n-1,0,-1):
     print("*" *i)
-print(ord('z'))
-def fibonacci(n):
+
+13.def fibonacci(n):
     if n <= 1:
         return n
     return fibonacci(n-1) + fibonacci(n-2)
